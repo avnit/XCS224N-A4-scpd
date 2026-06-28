@@ -40,6 +40,16 @@ def pad_sents(sents, pad_token):
     sents_padded = []
 
     ### START CODE HERE (~6 Lines)
+    # find max length
+    if len(sents) == 0:
+        return sents_padded
+
+    max_len = max(len(s) for s in sents)
+    for s in sents:
+        num_pad = max_len - len(s)
+        # create a new list so we don't mutate input
+        sents_padded.append(s + [pad_token] * num_pad)
+
     ### END CODE HERE
 
     return sents_padded

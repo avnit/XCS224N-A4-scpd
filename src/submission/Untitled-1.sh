@@ -1,0 +1,2 @@
+python run.py train --train-src=./chr_en_data/train.chr --train-tgt=./chr_en_data/train.en --dev-src=./chr_en_data/dev.chr --dev-tgt=./chr_en_data/dev.en --vocab=vocab.json --no-compile --backend=inductor  --lr=5e-4 --patience=1 --valid-niter=200 --batch-size=32 --dropout=.3
+ 

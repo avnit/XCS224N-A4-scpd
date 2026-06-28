@@ -673,7 +673,7 @@ class Test_1g(GradedTestCase):
             'TEST_OUTPUT_FILE': './submission/test_outputs.txt',
             'TEST_GOLD_FILE': './chr_en_data/test.en'
         }
-        self.assertTrue(os.path.exists(args['TEST_OUTPUT_FILE']),
+        self.assertTrue(os.path.exists(args['./solution/test_outputs.txt']),
                         f'Output test file ({args["TEST_OUTPUT_FILE"]}) does not exist. To generate this file, follow these steps:\n'
                         '1. Generate vocab.py (sh run.sh vocab)\n'
                         '2. Generate and train a model (sh run.sh train_gpu)\n'
